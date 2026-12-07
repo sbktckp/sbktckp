@@ -13,7 +13,7 @@
   </style>
   <rect x="0.5" y="0.5" width="899" height="359" rx="14" fill="#0B0E14" stroke="#232838"/>
   <text x="40" y="52" font-size="26" font-weight="700" letter-spacing="3" class="ink">GENERAL LEDGER</text>
-  <text x="40" y="76" font-size="12" letter-spacing="1" class="muted">ACCT: sbktckp   ·   STATEMENT PERIOD 2024 — PRESENT</text>
+  <text x="40" y="76" font-size="12" letter-spacing="1" class="muted">ACCT: sbktckp   ·   STATEMENT PERIOD 2024 TO PRESENT</text>
   <line x1="40" y1="96" x2="880" y2="96" stroke="#232838"/>
 
   <text x="40" y="120" font-size="11" font-weight="700" letter-spacing="2" class="debit">DEBIT</text>
@@ -21,7 +21,7 @@
   <line x1="460" y1="108" x2="460" y2="290" stroke="#232838"/>
 
   <g class="row d1">
-    <text x="40" y="156" font-size="13" class="ink">Intern — Horizontal</text>
+    <text x="40" y="156" font-size="13" class="ink">Intern · Horizontal</text>
     <text x="440" y="156" font-size="12" text-anchor="end" class="debit">CLOSED</text>
   </g>
   <g class="row d2">
@@ -30,11 +30,11 @@
   </g>
 
   <g class="row c1">
-    <text x="480" y="156" font-size="13" class="ink">CTO — Clipency</text>
+    <text x="480" y="156" font-size="13" class="ink">CTO · Clipency</text>
     <text x="880" y="156" font-size="12" text-anchor="end" class="credit">ACTIVE</text>
   </g>
   <g class="row c2">
-    <text x="480" y="190" font-size="13" class="ink">Web Developer — NexElite</text>
+    <text x="480" y="190" font-size="13" class="ink">Web Developer · NexElite</text>
     <text x="880" y="190" font-size="12" text-anchor="end" class="credit">ACTIVE</text>
   </g>
   <g class="row c3">

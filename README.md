@@ -81,14 +81,37 @@ Six shipped products. Twelve roles held. Two degrees in progress, at the same ti
 
 Every screenwriter learns this first. If you cannot pitch it in one line, you do not understand it yet. Here is every project, reduced to the one line each earned.
 
-| project | logline | stack | status |
-|---|---|---|---|
-| **[Examlytics](https://examlytics.in)** | The computer-based testing platform built for India's toughest entrance exams | Next.js, React, Supabase, Three.js/R3F | `IN THE AIR` |
-| **[Verve Run Club](https://ververun.club)** | The website, ticketing and live results behind a Bhubaneswar running club | Next.js, Supabase, Razorpay, TypeScript | `IN THE AIR` |
-| **[Ekam Finance](https://ekam-finance.vercel.app)** | Personal finance, made legible | Next.js 15, React 19, Supabase, Three.js | `IN THE AIR` |
-| **[NEXelite Media](https://github.com/sbktckp/NexElite)** | An agency site built to the standard real clients deserve | Next.js 16, React 19, GSAP, Lenis, Tailwind v4 | `FINAL APPROACH` |
-| **[Narva](https://narva.in)** | A digital storefront for a doctor-led sleep wellness brand | Next.js, GSAP | `LANDED` |
-| **[Clipency](https://clipency.in)** | Where viral content finds scale | Next.js, Supabase | `LANDED` |
+| project | logline | stack | source | status |
+|---|---|---|---|---|
+| **[Examlytics](https://examlytics.in)** | The computer-based testing platform built for India's toughest entrance exams | Next.js, React, Supabase, Three.js/R3F | private | `IN THE AIR` |
+| **[Verve Run Club](https://ververun.club)** | The website, ticketing and live results behind a Bhubaneswar running club | Next.js, Supabase, Razorpay, TypeScript | [verve](https://github.com/sbktckp/verve) | `IN THE AIR` |
+| **[IITian's Chinmay Academy](https://www.iitianschinmayacademy.in)** | A coaching institute's website, rebuilt with a video-course store inside it | Next.js 16, Supabase, Razorpay, Tailwind v4 | [IITian-s-Chinmay-Academy](https://github.com/sbktckp/IITian-s-Chinmay-Academy) | `IN THE AIR` |
+| **[EIPW 2.0](https://eipw.online)** | The home of an online British Parliamentary debating tournament | Next.js 16, React 19, hand-written CSS motion | [eipw2.0](https://github.com/sbktckp/eipw2.0) | `LANDED` |
+| **[Kamakshi & HeForShe](https://kamakshihfs.vercel.app)** | A gender-equality society's site, printed in four inks, with a tree that grows a leaf per pledge | Next.js 16, React 19, SVG | [kamakshi](https://github.com/sbktckp/kamakshi) | `FINAL APPROACH` |
+| **[Ekam Finance](https://smit.website/work/ekam-finance)** | Personal finance, made legible | Next.js 15, React 19, Supabase, Three.js | [ekam-finance](https://github.com/sbktckp/ekam-finance) | `IN THE AIR` |
+| **[NEXelite Media](https://smit.website/work/nexelite-media)** | An agency site built to the standard real clients deserve | Next.js 16, React 19, GSAP, Lenis, Tailwind v4 | private | `FINAL APPROACH` |
+| **[Tanishq Kansal](https://tanishqk.in)** | A portfolio that rebuilds itself out of 12,000 particles as you scroll | Next.js 16, React Three Fiber, GLSL | [Tanishq-Portfolio](https://github.com/sbktckp/Tanishq-Portfolio) | `LANDED` |
+| **Sky Eye Technology** | A drone company's site flying over a 62-drone flocking squadron | Next.js 16, three.js, Tailwind v4 | [sky-eye-technology](https://github.com/sbktckp/sky-eye-technology) | `LANDED` |
+| **[Narva](https://smit.website/work/narva)** | A digital storefront for a doctor-led sleep wellness brand | Next.js, GSAP | private | `LANDED` |
+| **[Clipency](https://smit.website/work/clipency)** | Where viral content finds scale | Next.js, Supabase | private | `LANDED` |
+
+<br>
+
+## OPEN SOURCE: READ THE FLIGHT PLANS
+
+Real products, real money, real traffic, with the code open so you can see how each one actually works. Every README has a **"read the code in this order"** path, so you can learn from it rather than just star it.
+
+| repo | what you can learn from it |
+|---|---|
+| **[verve](https://github.com/sbktckp/verve)** | Race-safe seat holds and price tiers in Postgres, Razorpay payments that never lose a ticket, a QR scanner for race day, and a test that fires 200 buyers at 80 seats |
+| **[IITian-s-Chinmay-Academy](https://github.com/sbktckp/IITian-s-Chinmay-Academy)** | A course store with server-side pricing, enrolment-gated video lessons, tested row-level security, and a demo mode that runs with no keys at all |
+| **[eipw2.0](https://github.com/sbktckp/eipw2.0)** | A full event site with no UI or animation libraries, a split-flap headline, a time-zone schedule, and content editable from one typed file |
+| **[kamakshi](https://github.com/sbktckp/kamakshi)** | Deterministic procedural SVG (a seeded pledge tree), scroll-pinned text, and a four-ink design system |
+| **[Tanishq-Portfolio](https://github.com/sbktckp/Tanishq-Portfolio)** | GPU particle morphing with custom shaders, scroll-driven 3D scenes, and graceful WebGL fallbacks |
+| **[sky-eye-technology](https://github.com/sbktckp/sky-eye-technology)** | Boid flocking and `InstancedMesh` in three.js, running as a full-page background |
+| **[ekam-finance](https://github.com/sbktckp/ekam-finance)** | A personal finance app with Supabase auth, RLS and server actions |
+
+The long-form build notes live on **[smit.website/blog](https://smit.website/blog)**: [price tiers that survive 200 people clicking at once](https://smit.website/blog/ticket-price-tiers-seat-holds-postgres), [Razorpay webhooks and reconciliation](https://smit.website/blog/razorpay-webhooks-reconciliation-nextjs), [building a run club site in two nights](https://smit.website/blog/build-run-club-website-nextjs-supabase) and more.
 
 <br>
 
@@ -107,6 +130,7 @@ Semester lab work, kept public so there is one place to point someone at a speci
 |---|---|---|
 | **[Design and Analysis of Algorithms](https://github.com/sbktckp/Design-and-Analysis-of-Algorithms)** | Algorithms Laboratory | ten lab days in C17, every program written twice: full, and short enough for a record book |
 | **[Computer Networks](https://github.com/sbktckp/Computer-Networks)** | Computer Networks Laboratory | endianness, TCP sockets, client server pairs, same full and compact split |
+| **[AI Lab](https://github.com/sbktckp/AI-Lab)** | Artificial Intelligence Laboratory | Python search and graph basics (BFS, DFS, mazes, adjacency lists), same full and compact split |
 
 <br>
 
