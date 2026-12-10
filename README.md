@@ -30,7 +30,7 @@
   <img src="https://komarev.com/ghpvc/?username=sbktckp&style=flat-square&color=6C63FF" alt="profile views" />
 </p>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="random quote" />
+<p align="center"><i>"Simplicity is prerequisite for reliability."</i><br/>Edsger W. Dijkstra</p>
 
 </div>
 
