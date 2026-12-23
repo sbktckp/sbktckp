@@ -3,11 +3,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=200&section=header&text=SMIT%20BHARAT%20PATIL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=engineer%20%C2%B7%20developer%20%C2%B7%20entrepreneur%20%C2%B7%20scientist%2C%20by%20training%20and%20by%20disposition&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://smit.website">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=20&duration=2600&pause=800&color=6C63FF&center=true&vCenter=true&width=650&lines=Founder+%26+CEO+%40+Examlytics;Director+of+Growth+%26+Technology+%40+Verve+Run+Club;Full+Stack+Engineer+%40+NEXelite+Media;Tech+Lead+%40+Kronicle+DebSoc+%26+Kamakshi+%26+HeForShe;The+testing+platform+built+for+India%27s+toughest+exams;Ask+me+about+Row-Level+Security+bugs;Currently+running+two+degrees+at+once" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=20&duration=2600&pause=800&color=6C63FF&center=true&vCenter=true&width=650&lines=Founder+%26+Director+%40+Examlytics+%26+AxiomPrep;Director+of+Growth+%26+Technology+%40+Verve+Run+Club;Full+Stack+Engineer+%40+NEXelite+Media;Tech+Lead+%40+Kronicle+DebSoc+%26+Kamakshi+%26+HeForShe;The+testing+platform+built+for+India%27s+toughest+exams;Ask+me+about+Row-Level+Security+bugs;Currently+running+two+degrees+at+once" alt="Typing SVG" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/Founder%20%26%20CEO-Examlytics-3ECF8E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Founder%20%26%20Director-Examlytics%20%26%20AxiomPrep-3ECF8E?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Director%20of%20Growth%20%26%20Technology-Verve%20Run%20Club-B23226?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Full%20Stack%20Engineer-NEXelite%20Media-7C5CFC?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Tech%20Lead-Kronicle%20DebSoc-0f3460?style=for-the-badge" />
@@ -42,7 +42,11 @@
 
 Seven roles running at once. One degree finishing at IIT Madras while another runs concurrently at KIIT. The console reads clear on all of it.
 
-**Founder & CEO of [Examlytics](https://examlytics.in).** The logline: *the computer-based testing platform built for India's toughest entrance exams.* NEET, JEE, CUET, the state CETs, GATE, UPSC CSE, all of it. NTA-style testing that behaves like the real exam, not a rehearsal for it. Retests generated from a student's own mistake history instead of a random question bank. Institute dashboards built for people running six branches, not one classroom. Offline-first, because the connectivity at most exam centers in this country is a plot twist nobody asked for. This repository's sibling, the internal ops portal, is where the daily build log actually lives.
+**Founder & Group Director of Examlytics Group of Companies**, home to Examlytics for coaching institutes and [AxiomPrep](https://axiomprep.in) for individual students.
+
+**Cut to BreakIt.** *"We test your tests."* An open source initiative from the group, MIT licensed, for competitive programming problem setters: it finds the wrong solutions your test data would let through and gives a small input that breaks them. [Try it](https://breakit.examlytics.in) · [Code](https://github.com/sbktckp/BreakIt)
+
+**Founder & Director of [Examlytics](https://examlytics.in).** The logline: *the computer-based testing platform built for India's toughest entrance exams.* NEET, JEE, CUET, the state CETs, GATE, UPSC CSE, all of it. NTA-style testing that behaves like the real exam, not a rehearsal for it. Retests generated from a student's own mistake history instead of a random question bank. Institute dashboards built for people running six branches, not one classroom. Offline-first, because the connectivity at most exam centers in this country is a plot twist nobody asked for. This repository's sibling, the internal ops portal, is where the daily build log actually lives.
 
 **Cut to Verve.** Director of Growth & Technology at [Verve Run Club](https://ververun.club), a running club in Bhubaneswar. Built the engine end to end: registration, Razorpay payments, QR tickets, a phone-based gate scanner that starts and stops each runner's clock, live results, and price tiers that step up on their own as seats fill. The first paid run brought in about ₹10,000 where a free run used to cost the club about ₹2,000. The write-ups: [how the profit was made](https://smit.website/blog/free-run-club-to-paid-event), [how the site was built in two nights](https://smit.website/blog/build-run-club-website-nextjs-supabase), and [how the price tiers survive 200 people clicking at once](https://smit.website/blog/ticket-price-tiers-seat-holds-postgres).
 
@@ -62,7 +66,7 @@ Six shipped products. Twelve roles held. Two degrees in progress, at the same ti
 
 | callsign | role | since | status |
 |---|---|---|---|
-| **[Examlytics](https://examlytics.in)** | Founder & CEO | Jul 2026 | `IN THE AIR` |
+| **[Examlytics](https://examlytics.in)** | Founder & Director | Jul 2026 | `IN THE AIR` |
 | **[Verve Run Club](https://ververun.club)** | Director of Growth & Technology | Sep 2026 | `IN THE AIR` |
 | **NEXelite Media** | Full Stack Engineer | Jul 2026 | `IN THE AIR` |
 | **Kacheri Diaries LLP** | Senior Community Manager | Nov 2025 | `IN THE AIR` |
@@ -163,7 +167,7 @@ flowchart LR
 <details>
 <summary><b>Weren't you CTO at Clipency last year, and now it's Examlytics?</b></summary>
 <br>
-Was, past tense. Left Clipency in August 2026, no drama, the runway just closed. Examlytics is where the fuel is going now: an actual exam-prep platform students in tier-2 and tier-3 India can trust to hold up on exam day, not a demo that only works for the person who built it. I founded it and run it as CEO.
+Was, past tense. Left Clipency in August 2026, no drama, the runway just closed. Examlytics is where the fuel is going now: an actual exam-prep platform students in tier-2 and tier-3 India can trust to hold up on exam day, not a demo that only works for the person who built it. I founded it and run it as Founder & Director.
 </details>
 
 <details>
